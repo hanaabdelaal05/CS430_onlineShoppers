@@ -8,6 +8,7 @@ Files
 CS430_Final_Project_Online_Shoppers.ipynb: full analysis (EDA, cleaning log, pipeline, models, tuning, interpretation). Runs top to bottom in about 4 minutes.
 online_shoppers_intention.csv: data.
 report
+PowerPoint presentation
 How to run
 
 pip install pandas scikit-learn matplotlib seaborn jupyter, then open the notebook and run all cells. random_state = 42 is used throughout.
